@@ -2,7 +2,7 @@ import flet as ft
 
 def main(page: ft.Page):
     mensagem = ft.Text("Escolha a opção correta!")
-    resposta_correta = "Gato"
+    resposta_correta = "cocker spaniel"
 
     def verificar_resposta(e):
         if e.control.content == resposta_correta:
@@ -27,6 +27,7 @@ def main(page: ft.Page):
                 ),
                 ft.Image(
                     src="images/cocker spaniel.jpg",
+                    border_radius=50,
                     height=200
                 ),
                 ft.Row(
